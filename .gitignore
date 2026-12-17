@@ -1,0 +1,24 @@
+# Fichiers générés par Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environnements virtuels
+.venv/
+venv/
+
+# Secrets et configuration locale
+.env
+*.key
+
+# Éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+
+# Tests et couverture
+.pytest_cache/
+htmlcov/
+
+# Données créées par TaskFlow
+tasks.json
